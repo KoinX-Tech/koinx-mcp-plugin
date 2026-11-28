@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "koinx": {
+      "type": "http",
+      "url": "https://mcp.koinx.com/mcp"
+    }
+  }
+}
