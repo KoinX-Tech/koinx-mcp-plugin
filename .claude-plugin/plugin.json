@@ -2,7 +2,7 @@
   "name": "koinx",
   "displayName": "KoinX",
   "version": "1.0.0",
-  "description": "KoinX crypto tax and portfolio. Look up the signed-in user's transactions, integrations, tax settings, gains, and missing acquisition history.",
+  "description": "KoinX crypto tax and portfolio. Look up the signed-in user's transactions, integrations, tax settings, gains, and integration errors.",
   "author": {
     "name": "KoinX",
     "url": "https://koinx.com"

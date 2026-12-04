@@ -2,7 +2,7 @@
 
 Look up a KoinX account from Cursor, Claude Code, or claude.ai. The plugin connects to the KoinX MCP server and includes a skill that tells the agent how to use the tools.
 
-Ask about transactions, integrations, tax settings, gains, prices, or missing acquisition history. The agent calls the KoinX tools for the signed-in user. Sign in when the connector asks. The plugin does not ask for an API key.
+Ask about transactions, integrations, tax settings, gains, prices, or integration errors. The agent calls the KoinX tools for the signed-in user. Sign in when the connector asks. The plugin does not ask for an API key.
 
 ## Data
 
