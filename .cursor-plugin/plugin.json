@@ -6,5 +6,6 @@
     "name": "KoinX"
   },
   "homepage": "https://koinx.com",
+  "license": "MIT",
   "keywords": ["koinx", "crypto", "tax", "portfolio"]
 }
