@@ -9,5 +9,6 @@
   },
   "homepage": "https://koinx.com",
   "keywords": ["koinx", "crypto", "tax", "portfolio"],
-  "license": "MIT"
+  "license": "MIT",
+  "icon": "./assets/logo.png"
 }
